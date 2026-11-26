@@ -1,0 +1,4 @@
+node_modules/
+**/.codex-for-agy/
+**/.claude-for-agy/
+.DS_Store

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codex-for-agy",
+  "displayName": "Codex Delegation",
+  "description": "Delegate read-only reviews and coding tasks to the local OpenAI Codex CLI, with persistent background job results inside Antigravity.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Review my current uncommitted changes with Codex.",
+    "Ask Codex to investigate and fix the failing test.",
+    "Challenge this change with a focused Codex review."
+  ],
+  "author": {
+    "name": "Morgan-Novara",
+    "url": "https://github.com/morganwang119"
+  },
+  "homepage": "https://github.com/morganwang119/agy-agent-plugins",
+  "repository": "https://github.com/morganwang119/agy-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "openai",
+    "code-review",
+    "delegation",
+    "background-jobs",
+    "developer-tools"
+  ]
+}
